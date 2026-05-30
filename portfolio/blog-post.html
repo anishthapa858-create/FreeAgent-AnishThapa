@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Building a Website Without Frameworks — Anish Thapa</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">Anish<span>.</span></a>
+      <ul class="navbar__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html" class="navbar__cta">Hire Me</a></li>
+      </ul>
+      <button class="navbar__hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-hero page-offset">
+    <div class="container page-hero__content">
+      <!-- BREADCRUMB NAVIGATION -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">›</span>
+        <a href="blog.html">Blog</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">Building a Website Without Frameworks</span>
+      </nav>
+      <span class="badge badge-blue" style="margin-bottom:0.75rem;display:inline-block">Web Development</span>
+      <h1 style="font-size:clamp(1.6rem,3.5vw,2.4rem)">Building a Website Without Frameworks:<br>What I Learned</h1>
+      <p style="margin-top:0.75rem">December 2024 &nbsp;·&nbsp; 8 min read &nbsp;·&nbsp; By Anish Thapa</p>
+    </div>
+  </header>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="article-layout">
+
+        <!-- ARTICLE CONTENT -->
+        <article class="article-content">
+
+          <p>When I first saw the assignment brief for ICT114, I thought: "No Bootstrap? No Tailwind? This is going to be painful." Nine pages, fully responsive, with CSS3 animations, JS form validation, and custom navigation. All handcrafted.</p>
+
+          <p>Three months later, I'm genuinely grateful for that constraint. Here's what building without frameworks taught me.</p>
+
+          <h2>1. CSS Custom Properties Changed Everything</h2>
+
+          <p>The first thing I did was define all my colours, spacing, shadows, and typography as CSS variables in the <code class="inline">:root</code> selector. At first it felt like extra work. By the end of the project it saved me dozens of hours.</p>
+
+          <code>:root {
+  --bg: #F5F7FA;
+  --surface: #FFFFFF;
+  --nav-bg: #1A2B50;
+  --accent: #2563EB;
+  --text: #111827;
+  --text-muted: #64748B;
+  --radius: 12px;
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.07);
+}</code>
+
+          <p>Changing the entire accent colour of the site went from a find-and-replace nightmare to a single-line edit. If you take one thing from this post, make it this: use CSS custom properties from day one.</p>
+
+          <h2>2. The Box Model Is Not Your Enemy</h2>
+
+          <p>I used to fight the box model. Padding, margin, borders all behaving unexpectedly. The fix was simple: <code class="inline">box-sizing: border-box</code> on everything, and actually taking 20 minutes to understand how the model works before reaching for <code class="inline">position: absolute</code>.</p>
+
+          <h2>3. Flexbox and Grid Solve Different Problems</h2>
+
+          <p>I made the mistake of reaching for Flexbox for everything at first. The distinction that finally clicked for me:</p>
+
+          <code>/* Flexbox: one-dimensional, content-driven layout */
+.nav-links { display: flex; gap: 1rem; align-items: center; }
+
+/* Grid: two-dimensional, container-driven layout */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}</code>
+
+          <p>Grid for the overall page structure. Flexbox for individual components and alignment. Once that distinction clicked, layouts became fast and predictable.</p>
+
+          <h2>4. The Intersection Observer API is Powerful</h2>
+
+          <p>I wanted fade-in animations as elements scrolled into view. My first instinct was a scroll event listener, which causes jank. Then I discovered the Intersection Observer API.</p>
+
+          <code>const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));</code>
+
+          <p>No scroll events, no performance problems. Each element animates exactly once as it enters the viewport, then is unobserved so the browser can clean it up.</p>
+
+          <h2>5. Form Validation Without a Library</h2>
+
+          <p>This was the part I dreaded most. But writing the JS form validation from scratch was actually a great exercise. The key insight: separate the validation logic, the error display logic, and the success logic into clearly named functions.</p>
+
+          <p>The full validation checks: required fields, email regex, minimum message length, phone format if provided, and real-time error clearing as the user types. All in about 80 lines of readable JavaScript.</p>
+
+          <h2>Final Thoughts</h2>
+
+          <p>The constraint of building without frameworks felt restrictive at first. By the end, it felt freeing. I now genuinely understand what frameworks are abstracting, which makes me better at using them when I eventually reach for them.</p>
+
+          <p>If you're an IT or CS student considering skipping the fundamentals to jump straight to React or Vue — don't. Build something ugly from scratch first. You'll thank yourself later.</p>
+
+          <!-- AUTHOR BOX -->
+          <div class="author-box">
+            <div class="author-box__avatar" aria-label="Author avatar">A</div>
+            <div>
+              <strong style="color:var(--text)">Anish Thapa</strong>
+              <p style="font-size:0.88rem;margin-top:0.15rem">Bachelor of IT student at Wentworth Institute, Sydney. Writing about web development, databases, and networking.</p>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap">
+            <a href="blog.html" class="btn btn-outline-dark">← Back to Blog</a>
+            <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+          </div>
+
+        </article>
+
+        <!-- SIDEBAR -->
+        <aside>
+          <div class="sidebar-widget">
+            <h4>Table of Contents</h4>
+            <ul style="display:flex;flex-direction:column;gap:0.5rem">
+              <li><a href="#" style="font-size:0.88rem;color:var(--accent)">1. CSS Custom Properties</a></li>
+              <li><a href="#" style="font-size:0.88rem;color:var(--text-muted)">2. The Box Model</a></li>
+              <li><a href="#" style="font-size:0.88rem;color:var(--text-muted)">3. Flexbox vs Grid</a></li>
+              <li><a href="#" style="font-size:0.88rem;color:var(--text-muted)">4. Intersection Observer</a></li>
+              <li><a href="#" style="font-size:0.88rem;color:var(--text-muted)">5. Form Validation</a></li>
+              <li><a href="#" style="font-size:0.88rem;color:var(--text-muted)">Final Thoughts</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-widget">
+            <h4>Tags</h4>
+            <div class="tags" style="margin-top:0.5rem">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Responsive</span><span class="tag">Accessibility</span>
+            </div>
+          </div>
+          <div class="sidebar-widget">
+            <h4>Related Posts</h4>
+            <ul style="display:flex;flex-direction:column;gap:0.75rem;margin-top:0.5rem">
+              <li><a href="blog.html" style="font-size:0.87rem;color:var(--accent)">CSS Custom Properties Are a Game Changer →</a></li>
+              <li><a href="blog.html" style="font-size:0.87rem;color:var(--accent)">Web Accessibility Basics →</a></li>
+              <li><a href="blog.html" style="font-size:0.87rem;color:var(--accent)">Getting Started with pytest →</a></li>
+            </ul>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">Anish<span>.</span></div>
+          <p class="footer__desc">IT student & aspiring web developer based in Sydney, Australia.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>More</h4>
+          <ul>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 Anish Thapa. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="GitHub">💻</a>
+          <a href="#" aria-label="LinkedIn">🔗</a>
+          <a href="#" aria-label="Email">✉️</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Anish Thapa</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">Anish<span>.</span></a>
+      <ul class="navbar__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html" class="navbar__cta">Hire Me</a></li>
+      </ul>
+      <button class="navbar__hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-hero page-offset">
+    <div class="container page-hero__content">
+      <p class="section-eyebrow">Say Hello</p>
+      <h1>Get In Touch</h1>
+      <p>Have a project, opportunity, or just want to chat? I'd love to hear from you.</p>
+    </div>
+  </header>
+
+  <!-- CONTACT SECTION -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- INFO PANEL -->
+        <aside class="contact-info fade-up">
+          <h3>Contact Information</h3>
+
+          <div class="contact-info-item">
+            <div class="contact-info-item__icon">📧</div>
+            <div>
+              <div class="contact-info-item__label">Email</div>
+              <div class="contact-info-item__value">anish.thapa@email.com</div>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-item__icon">📍</div>
+            <div>
+              <div class="contact-info-item__label">Location</div>
+              <div class="contact-info-item__value">Sydney, NSW, Australia</div>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-item__icon">⏱️</div>
+            <div>
+              <div class="contact-info-item__label">Response Time</div>
+              <div class="contact-info-item__value">Within 24 hours</div>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-item__icon">🎓</div>
+            <div>
+              <div class="contact-info-item__label">Institution</div>
+              <div class="contact-info-item__value">Wentworth Institute of Higher Education</div>
+            </div>
+          </div>
+
+          <div class="social-btns">
+            <a href="#" class="social-btn" aria-label="GitHub">💻</a>
+            <a href="#" class="social-btn" aria-label="LinkedIn">🔗</a>
+            <a href="#" class="social-btn" aria-label="Twitter">🐦</a>
+          </div>
+        </aside>
+
+        <!-- CONTACT FORM -->
+        <div class="fade-up">
+          <div class="form-card">
+            <h3 style="margin-bottom:1.5rem;color:var(--text)">Send a Message</h3>
+
+            <form id="contactForm" novalidate>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName">Full Name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="fullName" name="fullName" placeholder="e.g. Jane Smith" autocomplete="name" />
+                  <span class="error-msg" id="fullNameError" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+                  <span class="error-msg" id="emailError" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="subject">Subject <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="subject" name="subject" placeholder="e.g. Internship Enquiry" />
+                  <span class="error-msg" id="subjectError" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number <span style="color:var(--text-muted);font-weight:400">(optional)</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="+61 4XX XXX XXX" autocomplete="tel" />
+                  <span class="error-msg" id="phoneError" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" placeholder="Tell me about your project, opportunity, or question..." maxlength="500"></textarea>
+                <div class="char-counter" id="charCount">0 / 500</div>
+                <span class="error-msg" id="messageError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+                ✉️ Send Message
+              </button>
+
+              <div class="form-success" id="formSuccess" role="status">
+                ✅ Thanks for reaching out! I'll get back to you within 24 hours.
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="section-eyebrow">Common Questions</p>
+        <h2>FAQ</h2>
+      </div>
+      <div class="faq-grid fade-up">
+        <div class="faq-card">
+          <h4>Are you available for internships?</h4>
+          <p>Yes! I'm actively looking for internship and entry-level opportunities in web development and IT, particularly in Sydney or remote positions.</p>
+        </div>
+        <div class="faq-card">
+          <h4>What technologies do you work with?</h4>
+          <p>My core stack is HTML5, CSS3, and JavaScript. I'm also proficient in Python, SQL/MySQL, and have foundational networking skills using Cisco tools.</p>
+        </div>
+        <div class="faq-card">
+          <h4>Do you work on freelance projects?</h4>
+          <p>I'm open to small freelance web projects alongside my studies. Get in touch with your project details and I'll let you know if I can help.</p>
+        </div>
+        <div class="faq-card">
+          <h4>How quickly do you respond to messages?</h4>
+          <p>I aim to respond to all enquiries within 24 hours. For urgent matters, please mention it in your subject line.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">Anish<span>.</span></div>
+          <p class="footer__desc">IT student & aspiring web developer based in Sydney, Australia.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>More</h4>
+          <ul>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 Anish Thapa. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="GitHub">💻</a>
+          <a href="#" aria-label="LinkedIn">🔗</a>
+          <a href="#" aria-label="Email">✉️</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Anish Thapa</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">Anish<span>.</span></a>
+      <ul class="navbar__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html" class="navbar__cta">Hire Me</a></li>
+      </ul>
+      <button class="navbar__hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-hero page-offset">
+    <div class="container page-hero__content">
+      <p class="section-eyebrow">Thoughts & Tutorials</p>
+      <h1>Blog</h1>
+      <p>Writing about web development, IT studies, and things I find interesting in tech.</p>
+    </div>
+  </header>
+
+  <!-- Featured Post -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="section-eyebrow">Latest</p>
+        <h2>Featured Post</h2>
+      </div>
+      <div class="blog-featured fade-up">
+        <div class="blog-featured__img" aria-hidden="true">📝</div>
+        <div class="blog-featured__body">
+          <span class="badge badge-blue">Web Development</span>
+          <div class="blog-featured__meta">December 2024 &nbsp;·&nbsp; 8 min read</div>
+          <h2 class="blog-featured__title">Building a Website Without Frameworks: What I Learned</h2>
+          <p class="blog-featured__excerpt">For my ICT114 assignment I had to build a 9-page portfolio entirely from scratch — no Bootstrap, no Tailwind, no React. Here's what that experience taught me about CSS, the DOM, and the real fundamentals of the web.</p>
+          <a href="blog-post.html" class="btn btn-primary">Read Article →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- All Posts -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="section-eyebrow">All Articles</p>
+        <h2>Recent Posts</h2>
+      </div>
+      <div class="grid-3">
+
+        <article class="card blog-card fade-up">
+          <div class="blog-card__img" aria-hidden="true">🗄️</div>
+          <div class="blog-card__body">
+            <span class="badge badge-purple">Database</span>
+            <div class="blog-card__meta">November 2024 &nbsp;·&nbsp; 6 min read</div>
+            <h3 class="blog-card__title">Understanding Database Normalisation: From UNF to BCNF</h3>
+            <p style="font-size:0.88rem">A practical walkthrough of the normalisation process, with real examples from the Aurora Fitness database assignment.</p>
+            <a href="blog-post.html" style="font-size:0.85rem;font-weight:600;color:var(--accent);margin-top:1rem;display:inline-block">Read More →</a>
+          </div>
+        </article>
+
+        <article class="card blog-card fade-up">
+          <div class="blog-card__img" style="background:linear-gradient(135deg,#D1FAE5,#A7F3D0)" aria-hidden="true">🔌</div>
+          <div class="blog-card__body">
+            <span class="badge badge-green">Networking</span>
+            <div class="blog-card__meta">October 2024 &nbsp;·&nbsp; 5 min read</div>
+            <h3 class="blog-card__title">Star vs Bus Topology: A Beginner's Comparison</h3>
+            <p style="font-size:0.88rem">Breaking down the differences between star and bus network topologies based on my Cisco Packet Tracer lab work.</p>
+            <a href="blog-post.html" style="font-size:0.85rem;font-weight:600;color:var(--accent);margin-top:1rem;display:inline-block">Read More →</a>
+          </div>
+        </article>
+
+        <article class="card blog-card fade-up">
+          <div class="blog-card__img" style="background:linear-gradient(135deg,#FEF9C3,#FDE68A)" aria-hidden="true">🐍</div>
+          <div class="blog-card__body">
+            <span class="badge badge-blue">Python</span>
+            <div class="blog-card__meta">September 2024 &nbsp;·&nbsp; 4 min read</div>
+            <h3 class="blog-card__title">Getting Started with pytest: My First Unit Tests</h3>
+            <p style="font-size:0.88rem">Writing my first unit tests felt strange, but once it clicked I couldn't stop. Here's the mental model that helped it make sense.</p>
+            <a href="blog-post.html" style="font-size:0.85rem;font-weight:600;color:var(--accent);margin-top:1rem;display:inline-block">Read More →</a>
+          </div>
+        </article>
+
+        <article class="card blog-card fade-up">
+          <div class="blog-card__img" style="background:linear-gradient(135deg,#FCE7F3,#FBCFE8)" aria-hidden="true">🎨</div>
+          <div class="blog-card__body">
+            <span class="badge badge-blue">CSS</span>
+            <div class="blog-card__meta">August 2024 &nbsp;·&nbsp; 7 min read</div>
+            <h3 class="blog-card__title">CSS Custom Properties Are a Game Changer</h3>
+            <p style="font-size:0.88rem">Once I discovered CSS variables, I rewrote my entire stylesheet. Here's why they're essential and how to use them effectively.</p>
+            <a href="blog-post.html" style="font-size:0.85rem;font-weight:600;color:var(--accent);margin-top:1rem;display:inline-block">Read More →</a>
+          </div>
+        </article>
+
+        <article class="card blog-card fade-up">
+          <div class="blog-card__img" style="background:linear-gradient(135deg,#EDE9FE,#DDD6FE)" aria-hidden="true">🔐</div>
+          <div class="blog-card__body">
+            <span class="badge badge-purple">Cybersecurity</span>
+            <div class="blog-card__meta">July 2024 &nbsp;·&nbsp; 5 min read</div>
+            <h3 class="blog-card__title">Why Every Developer Should Think Like a Hacker</h3>
+            <p style="font-size:0.88rem">Security isn't an afterthought — it's part of good design. An introduction to developer-focused security thinking.</p>
+            <a href="blog-post.html" style="font-size:0.85rem;font-weight:600;color:var(--accent);margin-top:1rem;display:inline-block">Read More →</a>
+          </div>
+        </article>
+
+        <article class="card blog-card fade-up">
+          <div class="blog-card__img" style="background:linear-gradient(135deg,#E0F2FE,#BAE6FD)" aria-hidden="true">♿</div>
+          <div class="blog-card__body">
+            <span class="badge badge-green">Accessibility</span>
+            <div class="blog-card__meta">June 2024 &nbsp;·&nbsp; 6 min read</div>
+            <h3 class="blog-card__title">Web Accessibility Basics Every Developer Must Know</h3>
+            <p style="font-size:0.88rem">WCAG 2.1 AA seems overwhelming at first. Here are the 10 most impactful things you can do right now to make your site more accessible.</p>
+            <a href="blog-post.html" style="font-size:0.85rem;font-weight:600;color:var(--accent);margin-top:1rem;display:inline-block">Read More →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">Anish<span>.</span></div>
+          <p class="footer__desc">IT student & aspiring web developer based in Sydney, Australia.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>More</h4>
+          <ul>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 Anish Thapa. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="GitHub">💻</a>
+          <a href="#" aria-label="LinkedIn">🔗</a>
+          <a href="#" aria-label="Email">✉️</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Anish Thapa</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">Anish<span>.</span></a>
+      <ul class="navbar__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html" class="navbar__cta">Hire Me</a></li>
+      </ul>
+      <button class="navbar__hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-hero page-offset">
+    <div class="container page-hero__content">
+      <p class="section-eyebrow">My Work</p>
+      <h1>Projects</h1>
+      <p>A collection of projects built through coursework and personal learning. Filter by category below.</p>
+    </div>
+  </header>
+
+  <section class="section section--white">
+    <div class="container">
+
+      <!-- Filter Buttons -->
+      <div class="filter-btns">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="database">Database</button>
+        <button class="filter-btn" data-filter="network">Networking</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="grid-3">
+
+        <article class="card project-card fade-up" data-category="web">
+          <div class="project-card__image">
+            🌐
+            <span class="badge badge-blue project-card__badge">Web Dev</span>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Personal Portfolio Website</h3>
+            <p class="project-card__desc">A fully responsive 9-page portfolio built from scratch. Features CSS3 animations, animated skill bars, typed-text hero, JS form validation, and a filterable project grid — no frameworks used.</p>
+            <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Responsive</span></div>
+            <div class="project-card__footer">
+              <span class="badge badge-blue">ICT114</span>
+              <a href="#" class="project-card__link">View Code →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card fade-up" data-category="database">
+          <div class="project-card__image" style="background:linear-gradient(135deg,#EDE9FE,#DDD6FE)">
+            🗄️
+            <span class="badge badge-purple project-card__badge">Database</span>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Aurora Fitness & Wellness DB</h3>
+            <p class="project-card__desc">Full relational database for a fitness centre. Includes normalisation from UNF to BCNF, ER diagram, data dictionary, SQL DDL/DML, a view, and a stored procedure across 5 entities.</p>
+            <div class="tags"><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">ER Diagrams</span><span class="tag">Normalisation</span></div>
+            <div class="project-card__footer">
+              <span class="badge badge-purple">Database Unit</span>
+              <a href="#" class="project-card__link">View Report →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card fade-up" data-category="network">
+          <div class="project-card__image" style="background:linear-gradient(135deg,#D1FAE5,#A7F3D0)">
+            🔌
+            <span class="badge badge-green project-card__badge">Networking</span>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Network Topology Analysis</h3>
+            <p class="project-card__desc">Cisco Packet Tracer topology analysis covering linear bus, star, and hybrid configurations. Includes switch connectivity, IP addressing, and network performance evaluation.</p>
+            <div class="tags"><span class="tag">Cisco</span><span class="tag">Packet Tracer</span><span class="tag">LAN</span><span class="tag">TCP/IP</span></div>
+            <div class="project-card__footer">
+              <span class="badge badge-green">Networking Unit</span>
+              <a href="#" class="project-card__link">View Report →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card fade-up" data-category="python">
+          <div class="project-card__image" style="background:linear-gradient(135deg,#FEF9C3,#FDE68A)">
+            🐍
+            <span class="badge badge-blue project-card__badge">Python</span>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Image Processing Scripts</h3>
+            <p class="project-card__desc">Python scripts using PIL and OpenCV for image manipulation tasks including resizing, colour adjustments, watermarking, and batch processing for a marketing brief.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">PIL</span><span class="tag">OpenCV</span></div>
+            <div class="project-card__footer">
+              <span class="badge badge-blue">Personal Project</span>
+              <a href="#" class="project-card__link">View Code →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card fade-up" data-category="database">
+          <div class="project-card__image" style="background:linear-gradient(135deg,#FCE7F3,#FBCFE8)">
+            📋
+            <span class="badge badge-purple project-card__badge">Database</span>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">University Database Scenarios</h3>
+            <p class="project-card__desc">ER diagrams and SQL DDL for six scenarios: XYZ Organisation, ABC University, hospital system, online food delivery, and university examination system.</p>
+            <div class="tags"><span class="tag">SQL</span><span class="tag">ER Diagrams</span><span class="tag">draw.io</span></div>
+            <div class="project-card__footer">
+              <span class="badge badge-purple">Session 04</span>
+              <a href="#" class="project-card__link">View Report →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card fade-up" data-category="python">
+          <div class="project-card__image" style="background:linear-gradient(135deg,#E0F2FE,#BAE6FD)">
+            🧪
+            <span class="badge badge-blue project-card__badge">Python</span>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Unit Testing with pytest</h3>
+            <p class="project-card__desc">Test-driven development practice using pytest. Covers unit test design, fixture setup, parametrised tests, and CI-friendly test reporting for Python functions.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">pytest</span><span class="tag">TDD</span></div>
+            <div class="project-card__footer">
+              <span class="badge badge-blue">Personal Project</span>
+              <a href="#" class="project-card__link">View Code →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="cta-banner fade-up">
+        <div class="cta-banner__content">
+          <h2>Interested in collaborating?</h2>
+          <p>I'm always open to new opportunities, projects, and ideas. Let's build something great together.</p>
+          <a href="contact.html" class="btn btn-primary">Get In Touch →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">Anish<span>.</span></div>
+          <p class="footer__desc">IT student & aspiring web developer based in Sydney, Australia.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>More</h4>
+          <ul>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 Anish Thapa. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="GitHub">💻</a>
+          <a href="#" aria-label="LinkedIn">🔗</a>
+          <a href="#" aria-label="Email">✉️</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
